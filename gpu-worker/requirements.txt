@@ -1,0 +1,8 @@
+gradio>=5.0,<6.0
+spaces
+torch>=2.8.0
+git+https://github.com/huggingface/diffusers
+transformers>=4.49.0
+accelerate>=1.2.0
+safetensors
+imageio[ffmpeg]
